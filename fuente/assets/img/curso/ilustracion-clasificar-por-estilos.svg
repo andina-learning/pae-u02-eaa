@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="A la izquierda, un grupo de cinco estudiantes de pie, distintos entre sí en estatura, peinado y color. Una flecha lleva a la derecha, donde las mismas cinco personas aparecen repartidas en cuatro cajas alineadas sobre una repisa. La repisa no tiene apoyo: debajo de ella, en amarillo, solo el contorno punteado del soporte que haría falta para sostenerla.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · pae-u02-eaa · introducción (apertura, después del primer párrafo)
+       Concepto (DI, primer párrafo de la Introducción): «¿qué afirmación se pone a prueba al clasificar a un grupo por
+       estilos y qué evidencia haría falta para sostenerla?» y «la diversidad del estudiantado universitario es real».
+       No dibuja «la variable que más importa» (el DI no la nombra aquí) ni los rótulos de los estilos: las cajas van
+       sin nombre. Guion en insumos/ILUSTRACIONES.md. Familia: pae-u03-maa (fondo hielo, esquinas 18, sombra abismo 16 %).
+       Único amarillo: el soporte punteado, la evidencia que haría falta. Sin texto. -->
+  <defs>
+    <linearGradient id="ilu-clasificar-por-estilos-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-clasificar-por-estilos-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-clasificar-por-estilos-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-clasificar-por-estilos-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-clasificar-por-estilos-fondo)"/>
+    <circle cx="785" cy="120" r="210" fill="#FFFFFF" opacity=".5"/>
+
+    <!-- ══ El suelo ══ -->
+    <rect x="0" y="330" width="1200" height="70" fill="#B5E3EF" opacity=".35"/>
+    <rect x="48" y="328" width="1104" height="5" rx="2.5" fill="#1C4578" opacity=".35"/>
+
+    <!-- ══ El grupo: diverso, de pie ══ -->
+    <path d="M68 330V262Q68 234 100 234Q132 234 132 262V330Z" fill="#00417B"/>
+    <circle cx="100" cy="206" r="22" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M78 204A22 22 0 0 1 120 192Q106 200 78 204Z" fill="#00417B"/>
+    <path d="M146 330V244Q146 216 178 216Q210 216 210 244V330Z" fill="#3A93D0"/>
+    <path d="M153 188A25 25 0 0 1 203 188V214H153Z" fill="#3A93D0"/>
+    <circle cx="178" cy="188" r="22" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M156 186A22 22 0 0 1 198 174Q184 182 156 186Z" fill="#3A93D0"/>
+    <path d="M224 330V270Q224 242 256 242Q288 242 288 270V330Z" fill="#166B8D"/>
+    <circle cx="256" cy="186" r="10" fill="#166B8D"/>
+    <circle cx="256" cy="214" r="22" fill="#FFFFFF" stroke="#166B8D" stroke-width="6"/>
+    <path d="M234 210A22 22 0 0 1 278 210Q256 202 234 210Z" fill="#166B8D"/>
+    <path d="M302 330V252Q302 224 334 224Q366 224 366 252V330Z" fill="#5BA3BD"/>
+    <path d="M309 196A25 25 0 0 1 359 196V222H309Z" fill="#5BA3BD"/>
+    <circle cx="334" cy="196" r="22" fill="#FFFFFF" stroke="#5BA3BD" stroke-width="6"/>
+    <path d="M312 194A22 22 0 0 1 354 182Q340 190 312 194Z" fill="#5BA3BD"/>
+    <path d="M380 330V278Q380 250 412 250Q444 250 444 278V330Z" fill="#132B41"/>
+    <circle cx="412" cy="222" r="22" fill="#FFFFFF" stroke="#132B41" stroke-width="6"/>
+    <path d="M390 220A22 22 0 0 1 432 208Q418 216 390 220Z" fill="#132B41"/>
+
+    <!-- ══ Clasificar por estilos ══ -->
+    <g fill="none" stroke="#00417B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="458" y1="190" x2="506" y2="190"/>
+      <path d="M492 176L508 190L492 204"/>
+    </g>
+
+    <!-- ══ Las mismas personas, repartidas en cajas ══ -->
+    <path d="M552.6 170V139.2Q552.6 119.6 575 119.6Q597.4 119.6 597.4 139.2V170Z" fill="#00417B"/>
+    <circle cx="575" cy="100" r="15.4" fill="#FFFFFF" stroke="#00417B" stroke-width="4.2"/>
+    <path d="M559.6 98.6A15.4 15.4 0 0 1 589 90.2Q579.2 95.8 559.6 98.6Z" fill="#00417B"/>
+    <path d="M597.6 170V139.2Q597.6 119.6 620 119.6Q642.4 119.6 642.4 139.2V170Z" fill="#5BA3BD"/>
+    <path d="M602.5 100A17.5 17.5 0 0 1 637.5 100V118.2H602.5Z" fill="#5BA3BD"/>
+    <circle cx="620" cy="100" r="15.4" fill="#FFFFFF" stroke="#5BA3BD" stroke-width="4.2"/>
+    <path d="M604.6 98.6A15.4 15.4 0 0 1 634 90.2Q624.2 95.8 604.6 98.6Z" fill="#5BA3BD"/>
+    <path d="M699.6 170V139.2Q699.6 119.6 722 119.6Q744.4 119.6 744.4 139.2V170Z" fill="#3A93D0"/>
+    <path d="M704.5 100A17.5 17.5 0 0 1 739.5 100V118.2H704.5Z" fill="#3A93D0"/>
+    <circle cx="722" cy="100" r="15.4" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4.2"/>
+    <path d="M706.6 98.6A15.4 15.4 0 0 1 736 90.2Q726.2 95.8 706.6 98.6Z" fill="#3A93D0"/>
+    <path d="M824.6 170V139.2Q824.6 119.6 847 119.6Q869.4 119.6 869.4 139.2V170Z" fill="#166B8D"/>
+    <circle cx="847" cy="80.4" r="7" fill="#166B8D"/>
+    <circle cx="847" cy="100" r="15.4" fill="#FFFFFF" stroke="#166B8D" stroke-width="4.2"/>
+    <path d="M831.6 97.2A15.4 15.4 0 0 1 862.4 97.2Q847 91.6 831.6 97.2Z" fill="#166B8D"/>
+    <path d="M949.6 170V139.2Q949.6 119.6 972 119.6Q994.4 119.6 994.4 139.2V170Z" fill="#132B41"/>
+    <circle cx="972" cy="100" r="15.4" fill="#FFFFFF" stroke="#132B41" stroke-width="4.2"/>
+    <path d="M956.6 98.6A15.4 15.4 0 0 1 986 90.2Q976.2 95.8 956.6 98.6Z" fill="#132B41"/>
+    <g filter="url(#ilu-clasificar-por-estilos-sombra)">
+      <rect x="525" y="200" width="520" height="14" rx="6" fill="#00417B"/>
+    </g>
+    <g fill="#FFFFFF" stroke="#3A93D0" stroke-width="5" stroke-linejoin="round">
+      <rect x="545" y="126" width="105" height="74" rx="8"/>
+      <rect x="670" y="126" width="105" height="74" rx="8"/>
+      <rect x="795" y="126" width="105" height="74" rx="8"/>
+      <rect x="920" y="126" width="105" height="74" rx="8"/>
+    </g>
+
+    <!-- ══ El soporte que haría falta: ÚNICO AMARILLO ══ -->
+    <rect x="751" y="224" width="68" height="102" rx="6" fill="#F0B443" opacity=".28"/>
+    <rect x="751" y="224" width="68" height="102" rx="6" fill="none" stroke="#F0B443" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16"/>
+  </g>
+</svg>
