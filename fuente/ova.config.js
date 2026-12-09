@@ -63,11 +63,12 @@ module.exports = {
        y /ova-maquetar): «Tema 1» y «Tema 2» solo marcan el lugar. */
     /* Subtemas literales de la tabla de «Contenido de la unidad», sin el numeral 1.1, 2.1… ni el punto final
        que traen 1.1, 1.2, 1.3 y 3.1 (como gov-u01-dcc, 2026-11-22; arquitecto, 2026-12-07). El 1.2 va con el
-       texto de la tabla («cognitiva/neuroeducación»); el cuerpo dice otra cosa (ERRORES-ORIGEN F3). */
+       título del cuerpo («cognitiva y la neuroeducación»); la tabla dice «cognitiva/neuroeducación» (ERRORES-ORIGEN F3).
+       DESVIACIÓN DEL DI: corregido sin esperar el Word; decisión del arquitecto 2026-12-08 */
     { id: 'tema1',        titulo: 'Preferencias de aprendizaje y debate científico', tipo: 'tema',
       secciones: [
         { titulo: 'Modelos de estilos y preferencias de aprendizaje: enfoques de Honey-Alonso (CHAEA) y Fleming (VARK)', ancla: 'tema1-1' },
-        { titulo: 'El debate contemporáneo: críticas de la psicología cognitiva/neuroeducación frente al valor de los modelos como herramientas de metacognición y autorreflexión', ancla: 'tema1-2' },
+        { titulo: 'El debate contemporáneo: críticas de la psicología cognitiva y la neuroeducación frente al valor de los modelos como herramientas de metacognición y autorreflexión', ancla: 'tema1-2' },
         { titulo: 'Diagnóstico e instrumentos: aplicación ética y reflexiva de cuestionarios de diagnóstico en educación superior', ancla: 'tema1-3' },
       ] },
     { id: 'tema2',        titulo: 'Atención a la diversidad en la educación superior', tipo: 'tema',
